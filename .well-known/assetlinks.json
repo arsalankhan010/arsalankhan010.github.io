@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.arsalankhan010.routinemate",
+      "sha256_cert_fingerprints": [
+        "BE:DC:54:07:B6:A9:02:8D:B9:27:F9:A9:95:E3:EB:01:B6:FC:3A:33:93:74:84:BD:01:30:9C:DD:7D:AF:BA:14"
+      ]
+    }
+  }
+]
